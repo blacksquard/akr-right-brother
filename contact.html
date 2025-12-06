@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact | AKR Right Brothers</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="icon" type="image/png" href="AKR Sticker.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="navbar">
+        <div class="brand">
+          <img
+            src="AKR Sticker.png"
+            alt="AKR Right Brothers logo"
+            class="brand-logo"
+          />
+          <span class="brand-text">AKR Right Brothers</span>
+        </div>
+        <button class="nav-toggle" aria-label="Toggle navigation">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <ul class="nav-links">
+          <li><a href="index.html#home">Home</a></li>
+          <li><a href="collection.html">Collection</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section class="section contact-section">
+        <div class="section-header">
+          <h2>Contact & Customer Feedback</h2>
+          <p>
+            Reach out to AKR Right Brothers for enquiries, orders, and service.
+            Share your experience so we can keep improving.
+          </p>
+        </div>
+
+        <div class="contact-layout">
+          <div class="feedback-panel" style="grid-column: 1 / -1;">
+            <h3>Customer Feedback </h3>
+            <form id="feedback-form" class="form">
+              <input type="hidden" id="feedback-id" />
+              <div class="form-group">
+                <label for="feedback-name">Your name</label>
+                <input
+                  type="text"
+                  id="feedback-name"
+                  placeholder="e.g. Rahul Kumar"
+                  required
+                />
+              </div>
+              <div class="form-group">
+                <label for="feedback-contact">Email or phone</label>
+                <input
+                  type="text"
+                  id="feedback-contact"
+                  placeholder="e.g. rahul@example.com / +91-9xxxx xxxxx"
+                />
+              </div>
+              <div class="form-group">
+                <label for="feedback-message">Message</label>
+                <textarea
+                  id="feedback-message"
+                  rows="3"
+                  placeholder="Share your shopping experience or requirements"
+                  required
+                ></textarea>
+              </div>
+              <div class="form-group">
+                <label for="feedback-rating">Rating</label>
+                <select id="feedback-rating">
+                  <option value="5">Excellent (5)</option>
+                  <option value="4">Very good (4)</option>
+                  <option value="3">Good (3)</option>
+                  <option value="2">Average (2)</option>
+                  <option value="1">Poor (1)</option>
+                </select>
+              </div>
+              <div class="form-actions">
+                <button type="submit" class="btn primary" id="feedback-submit">
+                  Submit Feedback
+                </button>
+                <button
+                  type="button"
+                  class="btn ghost"
+                  id="feedback-reset"
+                >
+                  Clear Form
+                </button>
+              </div>
+              <p class="form-note">
+                Your feedback is saved automatically and will persist across page refreshes.
+              </p>
+            </form>
+
+            <div class="feedback-list-wrapper">
+              <h4>Recent Feedback</h4>
+              <div id="feedback-list" class="feedback-list"></div>
+            </div>
+          </div>
+
+          <div class="contact-details" style="grid-column: 1 / -1; margin-top: 2rem;">
+            <h3>Shop Information</h3>
+            <ul class="contact-list">
+              <li>
+                <strong>Address:</strong> 731/B, Radhanallur Main Road, Neelapadi, Nagpatttinam.
+              </li>
+              <li><strong>Phone:</strong> +91-75028 17192, +91-86084 60892</li>
+              <li><strong>Email:</strong> ashokrajmohan44@gmail.com</li>
+              <li>
+                <strong>Timings:</strong> Mon &ndash; Sun, 9:30 AM to 8:00 PM
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>
+        &copy; <span id="year"></span> AKR Right Brothers. All rights reserved.
+      </p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
+
+

@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Collection | AKR Right Brothers</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="icon" type="image/png" href="AKR Sticker.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="navbar">
+        <div class="brand">
+          <img
+            src="AKR Sticker.png"
+            alt="AKR Right Brothers logo"
+            class="brand-logo"
+          />
+          <span class="brand-text">AKR Right Brothers</span>
+        </div>
+        <button class="nav-toggle" aria-label="Toggle navigation">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <ul class="nav-links">
+          <li><a href="index.html#home">Home</a></li>
+          <li><a href="collection.html">Collection</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section class="section collection-section">
+        <div class="section-header">
+          <h2>Our Electrical Collection</h2>
+          <p>
+            Browse our main product lines &mdash; wires, switches, fans, solar
+            inverters, decorative lighting and accessories from AKR Right
+            Brothers.
+          </p>
+        </div>
+
+        <div class="collection-layout">
+          <div class="collection-grid-wrapper" style="grid-column: 1 / -1;">
+            <div class="collection-filters collection-filters-wide">
+              <input
+                type="search"
+                id="product-search"
+                placeholder="SEARCH PRODUCTS"
+              />
+            </div>
+            <div id="product-list" class="collection-grid"></div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>
+        &copy; <span id="year"></span> AKR Right Brothers. All rights reserved.
+      </p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
+
+
